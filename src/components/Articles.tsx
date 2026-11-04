@@ -1,9 +1,11 @@
 import React, { useState } from 'react';
 import cpDocExtract from '../assets/images/articles/cpDocExtract.png';
 import proxyutil from '../assets/images/articles/proxyutil.png';
+import fastApiImg from '../assets/images/articles/fastapi.png';
 import githubActionForPages from '../assets/images/articles/githubActionForPages.jpg';
 import cpDocExtractUrl from '../mdDocs/cpDocExtract.md';
 import githubActionForPagesFileUrl from '../mdDocs/githubActionForPages.md';
+import fastapi_middlewareUrl from '../mdDocs/fastapi_middleware_article.md';
 import proxyUtilFileUrl from '../mdDocs/proxyUtil.md';
 import '../assets/styles/Articles.scss';
 import JCMarkDown from '../components/JCMarkDown';
@@ -26,6 +28,12 @@ function Articles() {
             id: 3,
             image: proxyutil,
             markdownUrl: proxyUtilFileUrl,
+            alt: "Thumbnail 3"
+        },
+        {
+            id: 4,
+            image: fastApiImg,
+            markdownUrl: fastapi_middlewareUrl,
             alt: "Thumbnail 3"
         }
     ];
